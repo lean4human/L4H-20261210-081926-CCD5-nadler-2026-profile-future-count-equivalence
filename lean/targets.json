@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-081926-CCD5-nadler-2026-profile-future-count-equivalence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer adjacency radius $m$, are two realizable active profiles $\\omega,\\eta\\in\\Omega_m$ equal whenever they have the same number of legal insertion walks of every length? Equivalently, writing $W_m(t,\\omega)$ for the number of length-$t$ walks from $\\omega$, does\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$\nhold for every $\\omega,\\eta\\in\\Omega_m$?",
+          "title": "Future-count equivalence of Nadler’s active profiles",
+          "value": "The result determines the quotient of Nadler’s transfer states by equality of future counts. If the implication holds, all $2^{m+1}-m-1$ realizable states lie in distinct equivalence classes."
+        },
+        "zh": {
+          "statement": "对每个正整数邻接半径 $m$，若两个可实现的活跃剖面 $\\omega,\\eta\\in\\Omega_m$ 在每个步数下的合法插入游走数都相同，它们是否必定相等？等价地，记 $W_m(t,\\omega)$ 为从 $\\omega$ 出发的 $t$ 步游走数，问下列等价关系是否对所有 $\\omega,\\eta\\in\\Omega_m$ 成立。\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$",
+          "title": "纳德勒活跃剖面的后续计数等价性",
+          "value": "这一问题确定纳德勒的转移状态按后续计数相同所形成的商集。如果蕴含命题成立，全部 $2^{m+1}-m-1$ 个可实现状态都分属不同等价类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nathaniel Nadler"
+        ],
+        "locator": "§9.1, “Minimality of the profile representation,” first two paragraphs, printed and PDF p. 47. Remark 1, p. 15, explicitly describes equality of future counting behavior.",
+        "path": "README.md",
+        "prior_credit": "Nadler posed the profile-merging question in §9.1 and characterized the states and their transitions in §3. The pinned TrureTuring theorem paper_bounded_equivalence_iff proves that agreement through time m already forces equality of these profiles, so it answers the all-length question.",
+        "revision": "605c286f1168699add907e65688cd3f78dd0f004",
+        "sha256": "4984aebbbf6cc79a713463aa94a69b4f9cb248a253ca59d4f02de3b036451067"
+      },
+      "state": "preparing",
+      "target_digest": "320702dc0aa57bfa99a09f5d401f3a693704e79d17150ad65533749688485f8e"
+    }
+  }
 }
