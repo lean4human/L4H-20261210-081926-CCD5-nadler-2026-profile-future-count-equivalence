@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty list satisfies the bound and the increasing condition vacuously. A singleton is increasing. The final descent requires a penultimate and a final entry.",
+      "clause": "realizable-profile",
+      "conclusion": "The predicate accepts the dead state and the two realizable nonempty shapes. The entry bound and distinctness give the maximum length for nonempty lists.",
+      "definitions": "List entries are natural deficits strictly below the radius. Strict increase and the minimum-excluded condition enforce distinct entries in the required order.",
+      "dependencies": "Theorem Two characterizes the nondead profiles. Definition Six adds the dead state. The Lean predicate uses the local minimum-excluded predicate.",
+      "hypotheses": "Nadler’s first two definitions give the deficit coordinates for the adjacency-constrained permutations avoiding the increasing pattern of length three.",
+      "nonvacuity": "The empty list and the singleton with zero deficit are distinct admissible states at every positive radius.",
+      "quantifiers": "The bound applies to every entry of each list at the common positive radius. The descent branch supplies a prefix, its last entry and the final deficit.",
+      "scope_and_credit": "Nadler characterized realizable profiles. That characterization restricts both states compared in his question to the same profile space.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a final deficit of zero, the smaller-number requirement is vacuous and zero must still be absent from the prefix.",
+      "clause": "minimum-excluded-deficit",
+      "conclusion": "The final deficit equals the least missing deficit of its prefix. The increasing branch requires only strict increase and the entry bounds.",
+      "definitions": "The proposed last deficit is absent from the list and all smaller naturals occur there. This gives the least missing nonnegative integer.",
+      "dependencies": "Definition Five defines the least missing deficit. Theorem Two applies it to the prefix in the final-descent branch.",
+      "hypotheses": "The descent branch uses a strictly increasing, nonempty prefix and a final deficit smaller than its last entry.",
+      "nonvacuity": "At radius two the prefix consisting of the deficit one has least missing deficit zero, so the two-entry list satisfies the descent branch.",
+      "quantifiers": "The membership requirement ranges over every natural number strictly below the proposed last deficit.",
+      "scope_and_credit": "The minimum-excluded restriction is part of Nathaniel Nadler’s realizability theorem, in deficit coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the radius never occurs, the entire transformed list remains. If it occurs first, the child list is empty. An empty parent has no index.",
+      "clause": "insertion-transitions",
+      "conclusion": "The resulting list is the child under the paper’s transition map. This child stays in the same realizable state space.",
+      "definitions": "The front update prepends zero to all incremented entries. The internal update increments the indicated prefix and appends zero. Both keep the list before the first occurrence of the radius.",
+      "dependencies": "Definitions Three and Four give the trim and transitions. Proposition Two identifies the child profile after the insertion. Corollary Five gives closure.",
+      "hypotheses": "Positivity and the original entry bounds keep each new or incremented entry at most the radius. A legal internal index selects a proper prefix.",
+      "nonvacuity": "The singleton with zero deficit admits the front insertion at every positive radius. At radius two, the list with deficits one and zero has an internal insertion with an empty child.",
+      "quantifiers": "The walk recursion supplies one index for every legal first insertion site, from zero through one less than the length.",
+      "scope_and_credit": "Nadler’s update describes insertion of a new maximum. The recurrence only calls it at indices of legal insertion sites.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every state has one empty walk. The dead state has no positive-length walk because its sum over legal sites is empty.",
+      "clause": "walk-counts",
+      "conclusion": "The sum gives the paper’s completion count. Distinct legal sites produce distinct children by Proposition Three, so the edge and insertion counts agree.",
+      "definitions": "The base count is one. A positive-length walk is counted by its first legal site and a shorter continuation from that site’s child.",
+      "dependencies": "Definition Seven and Proposition Three specify the graph edges. Definition Nineteen gives the zero-length value and the successor recursion.",
+      "hypotheses": "The starting state lies at the fixed positive radius. Legal insertion keeps the child in the same state space.",
+      "nonvacuity": "A singleton has exactly one legal site and hence one walk of length one, while the dead state has none.",
+      "quantifiers": "Walk length ranges over all natural numbers. The source may be any realizable state, including the dead state.",
+      "scope_and_credit": "The manuscript denotes Nadler’s completion count with its common radius supplied explicitly.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The count agreement includes length zero. Radius zero lies outside the quantified positive domain. Empty and singleton profiles are included.",
+      "clause": "future-count-equivalence",
+      "conclusion": "Agreement at every length implies equality of the lists. Substituting equal lists yields count equality at every length and gives the converse.",
+      "definitions": "Realizable lists denote the transfer states, including the empty list. The walk function gives the completion count from a chosen state.",
+      "dependencies": "Remark One and the second paragraph of Section Nine, subsection One specify the source question. The pinned Trureturing theorem gives separation from counts through the radius.",
+      "hypotheses": "The hypotheses are positivity of the radius and realizability of both deficit lists. Either state may be the dead state.",
+      "nonvacuity": "For each positive radius there are distinct realizable states, for example the dead state and the state consisting of the zero deficit.",
+      "quantifiers": "Every positive natural radius and every pair of realizable lists at that radius are quantified. The count agreement ranges over every natural length.",
+      "scope_and_credit": "Nadler posed the pairwise merging question and Trureturing later formalized its resolution. Determining the smallest representation of the scalar sequence is a separate question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4a51e7a6f7a38e7fcc6830e97db0cec3df042ec070b28fea8fbcd906f1a2bfe4",
+  "repository": "lean4human/L4H-20261210-081926-CCD5-nadler-2026-profile-future-count-equivalence",
+  "reviewer_operation": "site-review-FQnFo9zB32cFjMPqSDYQGeePeVMLQBM-pVJcE5JXEWc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the realizable state space, the least missing deficit, the legal child transitions, the walk recursion and the full equivalence for two independently chosen realizable states at every positive radius. It accounts for both directions and for the dead state and the zero-length count. The minimum state space for the scalar sequence is a separate question in the same paragraph.",
+  "source_digest": "c985b96231697e5a092ecff0f154c9dd1a38d821a4f32041aeb7deb19372c3ea",
+  "target_id": "proposition"
+}
