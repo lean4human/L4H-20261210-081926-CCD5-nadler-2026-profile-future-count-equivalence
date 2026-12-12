@@ -24,6 +24,30 @@
           "value": "按全部后续游走计数相同归并纳德勒的可实现转移状态，每个等价类恰含一个状态。对每个正整数邻接半径，等价类数等于二的幂减去邻接半径再减一，其中指数为邻接半径加一。"
         }
       },
+      "review": {
+        "boundary_cases": "The dead state is the empty list and has no outgoing insertion. All states have one empty walk. Singletons use the increasing branch.",
+        "correspondence": {
+          "conclusion": "Equality of the walk counts at all lengths is equivalent to equality of the two deficit lists.",
+          "correspondence": "Natural lists faithfully represent the profiles. Natural lengths index the walk recursion, which sums across the legal first insertion sites.",
+          "definitions": "Theorem Two and Definition Six identify the state space. Definitions Three and Four specify the updates. Definition Nineteen gives the completion counts.",
+          "hypotheses": "The radius is any positive integer. Each of the two independently chosen profiles is realizable at that radius, allowing the dead state.",
+          "reviewer": "site-review-FQnFo9zB32cFjMPqSDYQGeePeVMLQBM-pVJcE5JXEWc",
+          "scope": "The equivalence tests pairwise merging by future counts. The paper’s separate questions about minimum state-space size and exponential lower bounds concern exact scalar enumeration.",
+          "source_statement": "The second paragraph of Section Nine, subsection One asks whether distinct profiles can be merged because their future behavior agrees. Remark One specifies future counting behavior."
+        },
+        "dependencies": "The Lean target imports Mathlib. The paper establishes the state and walk interpretations. The pinned Trureturing separation theorem gives the affirmative proof.",
+        "domains": "Positive natural radius, finite lists of natural deficits that are realizable at that radius, and natural lengths and counts.",
+        "evidence": {
+          "audit_sha256": "f4a911b1b07e6143018e0156ea12cc15e3e50632569b32bfe73cd25e188ec195",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4a51e7a6f7a38e7fcc6830e97db0cec3df042ec070b28fea8fbcd906f1a2bfe4"
+        },
+        "nonvacuity": "At every positive radius the empty list and the singleton with zero deficit are distinct realizable states, with different counts at length one.",
+        "preparer": "site-publication-1c260b40f3bdcf573656338c6f70b2a32347dd42",
+        "reviewer": "site-review-FQnFo9zB32cFjMPqSDYQGeePeVMLQBM-pVJcE5JXEWc",
+        "source_sha256": "c985b96231697e5a092ecff0f154c9dd1a38d821a4f32041aeb7deb19372c3ea",
+        "target_digest": "320702dc0aa57bfa99a09f5d401f3a693704e79d17150ad65533749688485f8e"
+      },
       "source": {
         "authors": [
           "Nathaniel Nadler"
@@ -34,7 +58,7 @@
         "revision": "1c260b40f3bdcf573656338c6f70b2a32347dd42",
         "sha256": "c985b96231697e5a092ecff0f154c9dd1a38d821a4f32041aeb7deb19372c3ea"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "320702dc0aa57bfa99a09f5d401f3a693704e79d17150ad65533749688485f8e"
     }
   }
