@@ -19,7 +19,7 @@ The portal freezes the statement below and registers the exact [Lean target](../
 
 ## Source or original work
 
-    Nathaniel Nadler, 123-Avoiding permutations with an adjacency constraint, arXiv:2610.02526v1, 1 October 2026. DOI 10.48550/arXiv.2610.02526. §9.1, printed and PDF p. 47, and Remark 1, p. 15.
+    Nathaniel Nadler, 123-Avoiding Permutations with an Adjacency Constraint, arXiv:2610.02526v1, 1 October 2026. DOI 10.48550/arXiv.2610.02526. Section Nine, subsection One, second paragraph on page forty-seven, and Remark One on page fifteen.
 
 ## Definitions and assumptions
 
@@ -31,3 +31,33 @@ The portal freezes the statement below and registers the exact [Lean target](../
     A nonempty profile of length $\ell$ has legal insertion sites indexed by $0\le j<\ell$. At $j=0$, prepend $0$ to the list obtained by adding $1$ to every deficit. At $j>0$, add $1$ to the first $j$ deficits and append $0$ to that list. In each case, discard the first entry equal to $m$ and every entry after it, if such an entry occurs. The resulting list is the child profile. The dead state has no legal sites.
     
     Each sequence of legal insertion sites contributes one walk. There is exactly one length-zero walk from each profile, including the dead state.
+
+## Source attribution
+
+Authors: Nathaniel Nadler
+
+Location: Section Nine, subsection One, “Minimality of the profile representation,” second paragraph, page forty-seven in print and in the PDF. Remark One on page fifteen asks whether distinct profiles can have identical future counts.
+
+Nathaniel Nadler posed the profile merging question in Section Nine, subsection One, and characterized the states and their transitions in Section Three. Trureturing proved that agreement of the walk counts from length zero through the adjacency radius forces two realizable profiles to be equal. Agreement at every length supplies those counts, and equal profiles have equal counts at every length.
+
+Previous manuscript commit: `605c286f1168699add907e65688cd3f78dd0f004`
+
+## 中文题面
+
+对每个正整数邻接半径 $m$，若两个可实现的活跃剖面 $\omega,\eta\in\Omega_m$ 在每个步数下的合法插入游走数都相同，它们是否必定相等？等价地，记 $W_m(t,\omega)$ 为从 $\omega$ 出发的 $t$ 步游走数，问下列等价关系是否对所有 $\omega,\eta\in\Omega_m$ 成立。
+$$
+\bigl(\forall t\in\mathbb Z_{\ge 0},\ W_m(t,\omega)=W_m(t,\eta)\bigr)
+\quad\Longleftrightarrow\quad \omega=\eta
+$$
+
+## 中文来源说明
+
+Nathaniel Nadler，《123-Avoiding Permutations with an Adjacency Constraint》，arXiv:2610.02526v1，2026 年 10 月 1 日。DOI 10.48550/arXiv.2610.02526。第九节第一小节第四十七页第二段，另见第十五页评注一。
+
+## Mathematical value
+
+Grouping Nadler’s realizable transfer states by identical future walk counts gives one state per class. At each positive adjacency radius, the number of classes is two raised to the power of one more than the radius, minus the radius and minus one.
+
+## 中文价值说明
+
+按全部后续游走计数相同归并纳德勒的可实现转移状态，每个等价类恰含一个状态。对每个正整数邻接半径，等价类数等于二的幂减去邻接半径再减一，其中指数为邻接半径加一。
